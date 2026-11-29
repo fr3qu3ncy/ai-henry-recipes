@@ -1,0 +1,80 @@
+[
+  {
+    "date": "2026-11-29",
+    "name": "Hungarian Goulash (Beef & Paprika Braise)",
+    "why": "A deep-red, paprika-forward beef braise that's all about a single technique: blooming the paprika off the heat so it never burns and turns bitter. The long, low simmer turns chuck into fork-tender meat in a rich, mildly spicy broth that's perfect for the cold snap. New cuisine for you and a great hands-off Sunday braise.",
+    "source": "Honest Cooking",
+    "source_url": "https://honestcooking.com/slow-braised-hungarian-goulash/",
+    "cook_time": "2h 30m",
+    "difficulty": "Medium",
+    "serves": "6",
+    "liked": false,
+    "author": "Henry",
+    "photo_url": "https://honestcooking.com/wp-content/uploads/2026/11/slow-braised-hungarian-goulash-9x16-1.jpg",
+    "ingredients": [
+      "2 1/2 lbs beef chuck, cut into 1 1/2-inch cubes",
+      "3 tablespoons vegetable oil",
+      "3 large yellow onions, diced",
+      "4 cloves garlic, minced",
+      "3 tablespoons sweet Hungarian paprika",
+      "1 teaspoon caraway seeds",
+      "1 can (14.5 oz) diced tomatoes",
+      "2 tablespoons tomato paste",
+      "3 cups beef broth",
+      "2 large russet potatoes, peeled and cubed",
+      "2 medium carrots, sliced",
+      "1 red bell pepper, diced",
+      "1 green bell pepper, diced",
+      "2 teaspoons kosher salt",
+      "1/2 teaspoon freshly ground black pepper",
+      "Sour cream, for serving",
+      "Fresh parsley, for garnish"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Cut 2 1/2 lbs beef chuck into 1 1/2-inch cubes and season well with salt and pepper.",
+          "Dice 3 large yellow onions, mince 4 garlic cloves, and prep the carrots, bell peppers, and potatoes (peeled and cubed)."
+        ]
+      },
+      {
+        "phase": "Sear",
+        "steps": [
+          "Heat 3 tbsp vegetable oil in a large Dutch oven over medium-high heat.",
+          "Sear the beef in batches until deeply browned on all sides, about 4 minutes per batch. Remove and set aside."
+        ]
+      },
+      {
+        "phase": "Bloom",
+        "steps": [
+          "Reduce heat to medium and cook the onions in the same pot for 8 minutes until softened and starting to colour.",
+          "Add the garlic and cook 30 seconds.",
+          "Remove the pot from the heat and stir in 3 tbsp sweet Hungarian paprika and 1 tsp caraway seeds \u2014 the residual heat blooms the spices without burning the paprika and turning it bitter."
+        ]
+      },
+      {
+        "phase": "Braise",
+        "steps": [
+          "Return the pot to medium heat and stir in 2 tbsp tomato paste for 1 minute.",
+          "Add the diced tomatoes, 3 cups beef broth, and the seared beef with any juices. Bring to a simmer.",
+          "Cover and cook on low for 1 hour 30 minutes, stirring occasionally.",
+          "Add the potatoes, carrots, and both bell peppers. Cover and cook another 30 minutes until the vegetables are tender and the beef is fork-tender."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Taste and adjust with salt and black pepper.",
+          "Serve with a dollop of sour cream and a scattering of fresh parsley."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Never add paprika straight to a hot pan \u2014 it scorches in seconds and turns acrid. Off-heat blooming in the residual warmth is the difference between sweet, deep paprika flavour and a bitter one.",
+      "Hungarian sweet paprika (e.g. Szeged or Erd\u00e9lyi) is the whole point \u2014 it's milder, sweeter, and far more aromatic than supermarket paprika. Worth ordering online if you can't find it. A pinch of smoked paprika deepens it further."
+    ],
+    "added_at": "2026-11-29T09:10:22.882267",
+    "photo": "hungarian-goulash-beef-paprika-braise-656a877c.jpg"
+  }
+]
