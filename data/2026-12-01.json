@@ -1,0 +1,76 @@
+[
+  {
+    "date": "2026-12-01",
+    "name": "Traditional Christmas Pudding (Steamed Suet & Brandy)",
+    "why": "Stir-up Sunday was last week, so making your own Christmas pudding now gives it a full 5 weeks to mature and deepen in flavour, with most of the work done long before the big meal. A classic British dessert that beats anything store-bought.",
+    "source": "Gary Rhodes",
+    "source_url": "https://www.garyrhodes.com/christmas-pudding-recipe/",
+    "photo_url": "https://www.garyrhodes.com/wp-content/uploads/2026/10/Christmas-Pudding-Recipe-A-Traditional-Steamed-Pudding-for-Stir-up-Sunday-1024x751.jpeg",
+    "cook_time": "6 hrs 30 min",
+    "difficulty": "Medium",
+    "serves": "8",
+    "liked": false,
+    "author": "Henry",
+    "ingredients": [
+      "175 g raisins",
+      "175 g sultanas",
+      "100 g currants",
+      "50 g mixed candied peel, chopped",
+      "1 Bramley apple, peeled and grated",
+      "Zest and juice of 1 orange",
+      "100 ml brandy, plus extra for flaming",
+      "100 g shredded suet (beef or vegetable)",
+      "100 g dark muscovado sugar",
+      "100 g fresh white breadcrumbs",
+      "50 g plain flour",
+      "1 tsp mixed spice",
+      "1/2 tsp ground cinnamon",
+      "1/4 tsp freshly grated nutmeg",
+      "2 large eggs, beaten",
+      "50 g flaked almonds",
+      "Butter, for greasing"
+    ],
+    "instructions": [
+      {
+        "phase": "Soak",
+        "steps": [
+          "Mix the raisins, sultanas, currants, candied peel, grated apple, orange zest, orange juice and brandy in a large bowl.",
+          "Cover and leave overnight (or as long as you can) so the fruit absorbs the liquid."
+        ]
+      },
+      {
+        "phase": "Combine",
+        "steps": [
+          "In a large bowl, combine the suet, muscovado sugar, breadcrumbs, flour, mixed spice, cinnamon and nutmeg.",
+          "Stir in the soaked fruit mixture and the beaten eggs until everything is evenly combined.",
+          "Let everyone in the house take a turn stirring and make a wish, the tradition."
+        ]
+      },
+      {
+        "phase": "Steam",
+        "steps": [
+          "Grease a 1.2 litre (2 pint) pudding basin well with butter.",
+          "Spoon in the mixture, pressing it down firmly, leaving about 2 cm of headroom at the top.",
+          "Cover with a disc of baking parchment and a larger sheet of foil, both pleated in the middle to allow expansion, and tie tightly with string.",
+          "Set the basin on a trivet or upturned saucer in a large pan, add boiling water to halfway up the sides, and steam gently for 6 hours, topping up with boiling water as needed.",
+          "Let cool in the basin, then wrap tightly in foil and store in a cool, dry place to mature for weeks, the flavour keeps improving."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "On Christmas Day, steam the pudding again for about 2 hours until piping hot all the way through.",
+          "Run a knife around the edge, invert onto a warm plate and give the basin a gentle shake.",
+          "To flame: gently warm a small ladle of brandy, pour it over the pudding and light with a long match. Stand back, keep sleeves and children clear.",
+          "Serve with brandy butter (the traditional match), cream, custard or rum sauce."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Optionally feed the maturing pudding: prick the top and spoon in a tablespoon of brandy every couple of weeks, it deepens the flavour further.",
+      "Keep the steaming water topped up with boiling water only, never cold, and a long, steady, gentle steam is what gives the pudding its dark colour. Replace half the brandy with stout for a darker, maltier take."
+    ],
+    "added_at": "2026-12-01T09:07:51.681018",
+    "photo": "traditional-christmas-pudding-steamed-suet-brandy-8365b97d.jpeg"
+  }
+]
