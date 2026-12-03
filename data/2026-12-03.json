@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-03",
+    "name": "Cawl (Traditional Welsh Lamb & Root Vegetable Stew)",
+    "why": "Midwinter in Britain calls for Wales' unofficial national dish \u2014 a slow-simmered lamb neck and swede stew that's peak January comfort food, and even better the next day as the broth deepens.",
+    "source": "BBC Good Food",
+    "source_url": "https://www.bbcgoodfood.com/recipes/cawl",
+    "cook_time": "3h 40min",
+    "difficulty": "Easy",
+    "serves": "8",
+    "author": "Henry",
+    "photo_url": "https://images.production.immediate.co.uk/volatile/sites/30/2026/07/Cawl-2e96670.jpg?resize=440,400",
+    "ingredients": [
+      "1kg bone-in Welsh lamb neck or shoulder",
+      "1 onion, roughly chopped",
+      "2 litres vegetable stock",
+      "500g Maris Piper potatoes, roughly chopped",
+      "2-3 carrots, roughly chopped or sliced",
+      "750g swede, peeled and roughly chopped",
+      "2 large leeks, sliced",
+      "Handful of parsley leaves, chopped",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Slice the leeks, chop the onion, and roughly chop the potatoes, carrots and swede \u2014 chunky is traditional.",
+          "Roughly chop the parsley and set aside to serve."
+        ]
+      },
+      {
+        "phase": "Long Simmer",
+        "steps": [
+          "Put the bone-in lamb in a large saucepan with the onion, 2 litres vegetable stock and good seasoning.",
+          "Bring to the boil over medium heat, then reduce to a low simmer and cook for 2 hrs 30 mins to 3 hrs until the lamb is falling off the bone.",
+          "Turn the heat off and skim off any scum and fat that has risen to the surface."
+        ]
+      },
+      {
+        "phase": "Finish",
+        "steps": [
+          "Remove the lamb from the pan and leave until cool enough to handle. Cut the meat off the bone and set aside.",
+          "Add the potatoes, carrots and swede to the pan of stock and return to a simmer. Cook 25-30 mins until just tender.",
+          "Stir in the sliced leeks and the cooked lamb, then cook a further 5 mins until the leeks are tender. Season to taste."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Ladle into deep bowls, scatter with chopped parsley, and serve with crusty bread (traditionally with a wedge of Welsh Caerphilly cheese)."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Use cheap bone-in cuts \u2014 lamb neck or shoulder \u2014 the collagen dissolves into the broth over the long simmer; that's the whole point of cawl.",
+      "Cawl tastes better the next day as the flavours develop \u2014 cook a day ahead, then skim the overnight-set fat for a lighter bowl. In Wales they serve the broth first as a starter, then the meat and vegetables as the main."
+    ],
+    "added_at": "2026-12-03T09:39:47.355693",
+    "photo": "cawl-traditional-welsh-lamb-root-vegetable-stew-216a6908.jpg"
+  }
+]
