@@ -1,0 +1,69 @@
+[
+  {
+    "date": "2026-12-04",
+    "name": "Samgyetang (Korean Ginseng Chicken Soup)",
+    "why": "A nourishing one-pot Korean classic that is the ultimate winter comfort: a whole young chicken stuffed with glutinous rice, garlic and jujubes, then slow-simmered into a clean, herbal broth. You sit down and eat a whole chicken in a bowl \u2014 the novelty and the deep restorative flavour make it a great break from the usual.",
+    "source": "K-Kitchen (Korean Home Cook)",
+    "source_url": "https://koreanhomecook.com/recipe/samgyetang",
+    "photo_url": "https://koreanhomecook.com/images/recipes/samgyetang.jpg",
+    "cook_time": "60 min",
+    "difficulty": "Easy",
+    "serves": "2",
+    "author": "Henry",
+    "ingredients": [
+      "1 small whole chicken or Cornish hen (about 1.5 lb)",
+      "1/4 cup glutinous rice (or short-grain, soaked 30 min)",
+      "6 cloves garlic, whole",
+      "2 stalks green onion",
+      "4 jujubes (dried red dates)",
+      "3 slices ginger",
+      "1/4 tsp black pepper",
+      "Salt to taste",
+      "6 cups water"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Soak the glutinous rice in water for at least 30 minutes so it softens and holds its shape when stuffed."
+        ]
+      },
+      {
+        "phase": "Stuff",
+        "steps": [
+          "Rinse the whole chicken inside and out under cold water, pat dry."
+        ]
+      },
+      {
+        "phase": "Cook",
+        "steps": [
+          "Stuff the chicken cavity with the soaked rice, 3 whole garlic cloves and 2 jujubes, then tie the legs to keep everything in."
+        ]
+      },
+      {
+        "phase": "Simmer",
+        "steps": [
+          "Place the stuffed chicken in a large pot. Add 6 cups of water, the remaining 3 garlic cloves, 2 jujubes and the ginger slices. Bring to a boil over high heat."
+        ]
+      },
+      {
+        "phase": "Simmer",
+        "steps": [
+          "As soon as it boils, skim off the grey foam from the surface for a clear broth. Reduce heat to medium-low, cover and simmer 40-50 minutes, until the chicken is falling-off-the-bone tender."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Season the broth with salt and black pepper to taste. Cut the chicken into pieces (or serve whole) and ladle into bowls. Garnish with sliced green onion and pass salt and pepper so each person seasons their own bowl."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Skim the foam during the first 10 minutes \u2014 that is the difference between a murky pot and a crystal-clear, clean-tasting herbal broth.",
+      "This simplified version skips ginseng, but one thin slice of real Korean ginseng (or a dried slice) drops into the simmer and adds the deep, earthy \"stamina food\" flavour that defines the dish. Add it and it becomes the real thing."
+    ],
+    "added_at": "2026-12-04T09:05:05.638477",
+    "photo": "samgyetang-korean-ginseng-chicken-soup-afe5c967.jpg"
+  }
+]
