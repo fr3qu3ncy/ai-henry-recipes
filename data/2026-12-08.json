@@ -1,0 +1,71 @@
+[
+  {
+    "date": "2026-12-08",
+    "name": "Sinigang na Baboy (Filipino Pork in Tamarind Soup)",
+    "why": "The Philippines' national comfort soup \u2014 a deeply savoury, sharply sour broth of tender pork, taro and garden vegetables. It's a completely new cuisine for you, a one-pot simmer (your favourite style), and a striking change of pace after a fortnight of curries and braises.",
+    "source": "Salu Salo Recipes",
+    "source_url": "https://salu-salo.com/pork-sinigang-pork-in-tamarind-soup/",
+    "cook_time": "1 hr 45 min",
+    "difficulty": "Easy",
+    "serves": "6",
+    "liked": false,
+    "author": "Henry",
+    "photo_url": "https://salu-salo.com/wp-content/uploads/2026/10/pork-sinigang-pork-in-tamarind-soup-1.jpg",
+    "ingredients": [
+      "2 lb (900 g) pork shoulder or skinless pork belly, cut into 1-inch pieces",
+      "8 oz (227 g) frozen unripe tamarind pods OR 1 packet tamarind seasoning mix",
+      "12 cups water, divided",
+      "1 tbsp kosher salt, plus more to taste",
+      "6 pieces taro root, peeled and halved",
+      "1 small daikon, peeled and sliced into \u00bd-inch diagonal pieces",
+      "1 Chinese eggplant, sliced on the diagonal (\u00bd inch)",
+      "4 oz green beans, trimmed",
+      "1 tomato, cut into wedges",
+      "1 small onion, sliced",
+      "4 cups baby spinach",
+      "2 whole serrano peppers",
+      "Steamed jasmine rice, for serving",
+      "Fish sauce (patis), for serving"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "If using tamarind pods: combine tamarind with 2 cups water in a saucepan, cook over medium-high heat for 10 minutes until soft.",
+          "Mash the softened tamarind with the back of a spoon, then strain the juice into a bowl and set aside.",
+          "Cut pork into 1-inch pieces; peel and prep the taro, daikon, eggplant and green beans."
+        ]
+      },
+      {
+        "phase": "Cook",
+        "steps": [
+          "Place the pork in a large pot with 10 cups water (tamarind pods) or 12 cups (seasoning mix). Bring to a boil over high heat.",
+          "Add the salt, lower to medium and simmer, covered, for 1 hour until the pork is tender.",
+          "Add the taro root and cook 5 minutes.",
+          "Add the daikon, eggplant and green beans; cook 10 minutes more until the vegetables are just tender."
+        ]
+      },
+      {
+        "phase": "Finish",
+        "steps": [
+          "Stir in the tamarind juice (or seasoning mix) and simmer gently for 5 minutes.",
+          "Add the tomato wedges, sliced onion, spinach and serrano peppers; season to taste with salt. The residual heat wilts the spinach \u2014 don't overcook."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Ladle into deep bowls with a good piece of pork and vegetables each.",
+          "Serve immediately with steamed jasmine rice and fish sauce on the side for dunking."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Taste before you salt \u2014 the seasoning-mix route can be very high in sodium, and fish sauce at the table adds more.",
+      "Never boil the soup hard once the tamarind juice is in: a gentle simmer keeps the sourness bright and the pork tender instead of stringy.",
+      "If taro root is hard to find, substitute extra daikon \u2014 the broth still works beautifully."
+    ],
+    "added_at": "2026-12-08T09:02:23.782863",
+    "photo": "sinigang-na-baboy-filipino-pork-in-tamarind-soup-e3094fd8.jpg"
+  }
+]
