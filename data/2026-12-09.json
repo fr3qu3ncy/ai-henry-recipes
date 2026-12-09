@@ -1,0 +1,61 @@
+[
+  {
+    "date": "2026-12-09",
+    "name": "Beef Massaman Curry (BBC Good Food)",
+    "why": "A proper winter braise: 2 hours of hands-off oven time turns cheap stewing beef meltingly tender in a sweet-sour, deeply aromatic Thai sauce. The tamarind-cinnamon-coconut profile sits right between his loved tagine-with-apricots sweet-savoury balance and his curry comfort zone.",
+    "source": "BBC Good Food",
+    "source_url": "https://www.bbcgoodfood.com/recipes/beef-massaman-curry",
+    "photo_url": "https://images.immediate.co.uk/production/volatile/sites/30/2020/08/recipe-image-legacy-id-1035626_12-10a1140.jpg",
+    "cook_time": "2 hr 25 min",
+    "difficulty": "Easy",
+    "serves": "4",
+    "author": "Henry",
+    "liked": false,
+    "ingredients": [
+      "85g unsalted peanuts",
+      "400ml can coconut milk",
+      "4 tbsp massaman curry paste",
+      "600g stewing beef steak, cut into large chunks",
+      "450g waxy potatoes, cut into 2.5cm chunks",
+      "1 onion, cut into thin wedges",
+      "4 kaffir lime leaves (Thai shops, or dried from supermarkets)",
+      "1 cinnamon stick",
+      "1 tbsp tamarind paste",
+      "1 tbsp palm sugar or soft light brown sugar",
+      "1 tbsp fish sauce",
+      "1 red chilli, deseeded and finely sliced, to serve",
+      "jasmine rice, to serve"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Heat oven to 200C/180C fan/gas 6.",
+          "Roast the peanuts on a baking tray for 5 mins until golden brown. When cool enough to handle, roughly chop them. Reduce oven to 180C/160C fan/gas 4."
+        ]
+      },
+      {
+        "phase": "Cook",
+        "steps": [
+          "Heat 2 tbsp of the coconut milk in a large casserole dish with a lid (use the cream that has set on top of the can if there is any).",
+          "Add the curry paste and fry for 1 min, then stir in the beef and fry until well coated and sealed.",
+          "Stir in the rest of the coconut milk with half a can of water, the potatoes, onion, lime leaves, cinnamon stick, tamarind paste, sugar, fish sauce and most of the chopped peanuts.",
+          "Bring to a simmer, then cover and cook for 2 hrs in the oven until the beef is meltingly tender."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Uncover, sprinkle with the sliced red chilli and the remaining peanuts.",
+          "Serve straight from the dish with jasmine rice."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Don't shake the coconut milk can \u2014 spoon the thick cream that sets on top into the pan first and fry the paste in it; that's where the aroma lives, and it stops the paste burning.",
+      "Taste and adjust at the end: massaman should balance sweet (sugar), salty (fish sauce) and sour (tamarind) \u2014 a squeeze of lime and a pinch of sugar fixes an off-balance curry."
+    ],
+    "added_at": "2026-12-09T09:09:30.607346",
+    "photo": "beef-massaman-curry-bbc-good-food-fb065d85.jpg"
+  }
+]
