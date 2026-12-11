@@ -1,0 +1,78 @@
+[
+  {
+    "date": "2026-12-11",
+    "name": "Ghormeh Sabzi (Persian Herb & Lamb Stew)",
+    "why": "Iran's national dish \u2014 a dark, tangy winter braise built on slowly fried herbs and dried limes. A slow hands-off simmer that suits midwinter, with completely new flavours for you beyond the Korean and Indian cook-ups so far.",
+    "source": "Zaffaron",
+    "source_url": "https://zaffaron.com/recipe/ghormeh-sabzi-stew",
+    "photo_url": "https://givukaorkjkksslrzuum.supabase.co/storage/v1/object/public/recipe-images/recipes/ghormeh-sabzi-stew.jpg",
+    "cook_time": "3 hrs 15 min",
+    "difficulty": "Medium",
+    "serves": "6",
+    "author": "Henry",
+    "liked": false,
+    "ingredients": [
+      "700 g lamb shoulder or stew meat, boneless, cut into 3\u20134 cm cubes",
+      "1 large yellow onion, finely diced",
+      "60 ml neutral oil, divided",
+      "2 tsp ground turmeric",
+      "2 tsp kosher salt, plus more to taste",
+      "1 tsp black pepper, freshly ground",
+      "4 dried limes (limoo amani), pierced",
+      "1200 ml hot water, plus more as needed",
+      "300 g cooked red kidney beans, drained (or 1 x 425 g can, drained)",
+      "200 g fresh parsley, finely chopped",
+      "120 g fresh cilantro, finely chopped",
+      "60 g fresh chives, finely chopped (or Persian tareh if available)",
+      "25 g fresh fenugreek leaves, finely chopped (or 2 tbsp dried fenugreek)"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Rinse the chopped herbs in cold water, lift out and drain well. Spread on a tray and air-dry 10\u201315 minutes so they saut\u00e9 rather than steam.",
+          "Pierce each dried lime 3\u20134 times with a fork and soak in warm water for 20 minutes to soften and reduce harsh bitterness."
+        ]
+      },
+      {
+        "phase": "Brown",
+        "steps": [
+          "In a heavy pot over medium heat, warm 2 tbsp (30 ml) oil. Add the diced onion and cook 10\u201312 minutes, stirring, until deeply golden.",
+          "Add the turmeric and stir 30 seconds until fragrant. Add lamb, salt and pepper; brown 8\u201310 minutes, turning so most sides pick up colour without burning the onions."
+        ]
+      },
+      {
+        "phase": "Simmer",
+        "steps": [
+          "Pour in 1200 ml hot water, scraping the bottom to release browned bits. Bring to a gentle boil, then reduce to a low simmer, partially covered, for 60 minutes. Skim any foam in the first 10 minutes. Keep the simmer gentle \u2014 vigorous boiling toughens the meat."
+        ]
+      },
+      {
+        "phase": "Fry the herbs",
+        "steps": [
+          "While the lamb simmers, heat the remaining 2 tbsp oil in a wide skillet over medium-high heat. Add the chopped herb mix and saut\u00e9 18\u201325 minutes, stirring often, until the herbs darken, the moisture evaporates and the aroma turns nutty. Lower the heat if they threaten to scorch."
+        ]
+      },
+      {
+        "phase": "Combine & finish",
+        "steps": [
+          "Add the fried herbs and drained kidney beans to the pot, add the soaked dried limes, and stir. Simmer partially covered for 60\u201375 minutes, until the lamb is fork-tender and the stew looks darker and lightly glossy from the herb oil.",
+          "Taste and adjust salt. For more tang, gently press one lime against the pot to release juice \u2014 don't burst them all or the stew turns bitter.",
+          "Simmer uncovered 10\u201315 minutes to thicken to a spoon-coating consistency, adding a splash of hot water if it tightens too much."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Rest the stew off heat, covered, for 10 minutes so the flavours settle.",
+          "Serve hot with steamed basmati or saffron Persian rice (chelow), with optional torshi (pickles) or fresh herbs on the side."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Frying the herbs well is the whole dish \u2014 under-fried herbs taste grassy, and the stew needs that dark, nutty concentration. Don't rush this stage.",
+      "If fresh fenugreek isn't available, use 2 tbsp dried fenugreek leaves, but crumble them in during the last 5 minutes of frying so they don't burn; a little goes a long way and too much turns the stew bitter."
+    ],
+    "photo": "ghormeh-sabzi-persian-herb-lamb-stew-68638da0.jpg"
+  }
+]
