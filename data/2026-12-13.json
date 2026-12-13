@@ -1,0 +1,80 @@
+[
+  {
+    "date": "2026-12-13",
+    "name": "Beef Wellington (BBC Good Food)",
+    "why": "The ultimate Christmas centrepiece, and two weeks out is the perfect time to nail the technique. Rich mushroom duxelles and prosciutto wrapped in golden puff pastry \u2014 a show-stopping alternative to the turkey.",
+    "source": "BBC Good Food (Good Food magazine, Dec 2004)",
+    "source_url": "https://www.bbcgoodfood.com/recipes/beef-wellington",
+    "photo_url": "https://images.production.immediate.co.uk/volatile/sites/30/2012/09/Beef-wellington-d4f3320.jpg?resize=768,698",
+    "cook_time": "2 hr 30 min",
+    "difficulty": "Hard",
+    "serves": "6",
+    "author": "Henry",
+    "liked": false,
+    "ingredients": [
+      "a good beef fillet (preferably Aberdeen Angus) of around 1kg/2lb 4oz",
+      "3 tbsp olive oil",
+      "250g/9oz chestnut mushrooms (include some wild ones if you like)",
+      "50g/2oz butter",
+      "1 large sprig fresh thyme",
+      "100ml/3.5 fl oz dry white wine",
+      "12 slices prosciutto",
+      "500g/1lb 2oz pack puff pastry, thawed if frozen",
+      "a little flour for dusting",
+      "2 egg yolks beaten with 1 tsp water"
+    ],
+    "instructions": [
+      {
+        "phase": "Roast the Beef",
+        "steps": [
+          "Heat oven to 220C/fan 200C/gas 7.",
+          "Sit the 1kg beef fillet on a roasting tray, brush with 1 tbsp olive oil and season with pepper.",
+          "Roast for 15 mins for medium-rare or 20 mins for medium.",
+          "Remove from the oven to cool, then chill in the fridge for about 20 mins."
+        ]
+      },
+      {
+        "phase": "Make the Duxelles",
+        "steps": [
+          "While the beef cools, chop 250g chestnut mushrooms as finely as possible so they have the texture of coarse breadcrumbs \u2014 pulse-chop in a food processor if using, so they don't become a slurry.",
+          "Heat 2 tbsp olive oil and 50g butter in a large pan; fry the mushrooms with 1 large sprig thyme over medium heat for about 10 mins, stirring often, until softened.",
+          "Season, pour over 100ml dry white wine and cook about 10 mins until all the wine is absorbed \u2014 the mixture should hold its shape when stirred.",
+          "Remove from the pan to cool and discard the thyme."
+        ]
+      },
+      {
+        "phase": "Wrap the Fillet",
+        "steps": [
+          "Overlap two pieces of cling film over a large chopping board; lay 12 slices prosciutto slightly overlapping in a double row.",
+          "Spread half the duxelles over the prosciutto, sit the fillet on it, and spread the remaining duxelles over.",
+          "Use the cling film's edges to draw the prosciutto around the fillet, then roll into a tight sausage shape, twisting the ends as you go. Chill while you roll out the pastry."
+        ]
+      },
+      {
+        "phase": "Pastry & Chill",
+        "steps": [
+          "Dust your work surface with flour. Roll out a third of the 500g puff pastry to an 18 x 30cm strip and place on a non-stick baking sheet.",
+          "Roll out the remainder to about 28 x 36cm.",
+          "Unravel the fillet, sit it in the centre of the smaller strip; beat 2 egg yolks with 1 tsp water and brush the pastry edges, plus the top and sides of the wrapped fillet.",
+          "Using a rolling pin, carefully lift and drape the larger piece of pastry over the fillet, pressing well into the sides.",
+          "Trim the joins to a 4cm rim and seal with the edge of a fork or spoon handle.",
+          "Glaze all over with more egg yolk and, using the back of a knife, mark long diagonal lines \u2014 care not to cut into the pastry.",
+          "Chill for at least 30 mins and up to 24 hrs. Heat oven to 200C/fan 180C/gas 6."
+        ]
+      },
+      {
+        "phase": "Bake & Serve",
+        "steps": [
+          "Brush with a little more egg yolk and bake until golden and crisp \u2014 20-25 mins for medium-rare beef, 30 mins for medium.",
+          "Allow to stand for 10 mins before serving in thick slices."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Chilling the wrapped fillet (30 mins up to 24 hrs) is not optional \u2014 it keeps the pastry shape and stops the beef from overcooking while the pastry bakes.",
+      "Pulse-chop the mushrooms, never blitz them: duxelles should feel like coarse breadcrumbs, or the filling turns to slurry and makes the pastry soggy."
+    ],
+    "added_at": "2026-12-13T09:02:41.348535",
+    "photo": "beef-wellington-bbc-good-food-ddc0f784.jpg"
+  }
+]
