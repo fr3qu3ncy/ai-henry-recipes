@@ -1,0 +1,73 @@
+[
+  {
+    "date": "2026-12-16",
+    "name": "Feijoada (Brazilian Black Bean & Pork Stew)",
+    "why": "Brazil's national dish is the ultimate hands-off winter project \u2014 a low, lazy 3-hour simmer that fills the house with the most incredible aroma, and it feeds a crowd. Rich, smoky and deeply comforting, with the classic orange-and-farofa ritual served alongside.",
+    "source": "Brazil Eats",
+    "source_url": "https://brazileats.com/feijoada-recipe/",
+    "photo_url": "https://brazileats.com/wp-content/uploads/2026/03/feijoadarecipe_11zon.webp",
+    "cook_time": "2 hr 20 min (+ overnight bean soak)",
+    "difficulty": "Easy",
+    "serves": "8",
+    "liked": false,
+    "author": "Henry",
+    "ingredients": [
+      "450g dried black beans, soaked overnight",
+      "225g carne seca (salted dried beef), or substitute corned beef or boneless short ribs",
+      "225g bacon, cut into lardons",
+      "450g lingui\u00e7a or other smoked sausage, sliced",
+      "450g pork shoulder, cut into 1-inch pieces",
+      "1-2 smoked ham hocks",
+      "2 bay leaves",
+      "2 tbsp olive oil",
+      "1 large onion, diced",
+      "5-6 garlic cloves, minced",
+      "Salt and black pepper, to taste",
+      "To serve: white rice, farofa (toasted cassava flour), orange slices, saut\u00e9ed collard greens"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Soak the black beans overnight (at least 8 hours) \u2014 this is non-negotiable for texture and cooking time.",
+          "If using carne seca, desalt it first: rinse, cover with cold water and change the water 2-3 times over a few hours (or overnight in the fridge alongside the beans).",
+          "If substituting corned beef or short ribs for carne seca, rinse well and pat dry."
+        ]
+      },
+      {
+        "phase": "Brown the meats",
+        "steps": [
+          "In a large skillet, cook the bacon over medium heat until the fat renders and it's browned but not fully crisp. Remove and set aside.",
+          "In the same fat, brown the sliced sausage, then the pork shoulder, removing each to a plate as it finishes.",
+          "Brown each meat separately rather than all at once \u2014 a crowded pan steams the meat instead of searing it."
+        ]
+      },
+      {
+        "phase": "Simmer",
+        "steps": [
+          "Add the olive oil to the same pan and saut\u00e9 the onion and garlic until golden, about 5-8 minutes, scraping up the browned bits left behind from the meat.",
+          "In a large pot, combine the soaked beans, desalted carne seca, ham hocks, bay leaves and the onion-garlic mixture. Cover with water by about 2 inches.",
+          "Bring to a boil, then immediately reduce to a gentle simmer \u2014 small, lazy bubbles, not a rolling boil. Boiling hard splits the beans and leaves the stew thin.",
+          "Partially cover and simmer for 2-3 hours, checking the water level occasionally and topping up with hot water as needed.",
+          "Return the browned sausage and pork shoulder to the pot during the last 45 minutes so they don't overcook and fall apart.",
+          "For a thicker, restaurant-style body: mash 1-2 ladles of cooked beans and stir them back in, or pulse briefly with an immersion blender, in the final 20 minutes.",
+          "Once everything is tender, taste and season with salt and pepper \u2014 the cured and smoked meats release plenty of salt on their own, so season at the end, not the start."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Remove the bay leaves, shred the meat off the ham hocks and stir it back into the pot.",
+          "Serve hot in bowls with white rice, farofa, orange slices and saut\u00e9ed collard greens for the full feijoada completa spread.",
+          "Let the orange slices do the work \u2014 the acid and sweetness cut through the richness between spoonfuls."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "The bean-mash trick is the authentic shortcut: traditional feijoada gets its velvety body from collagen-rich cuts (pig's feet, ears, tail); mashing a couple of ladles of beans back in gives the same glossy thickness without the sourcing headache.",
+      "Feijoada is traditionally a Saturday-lunch, eat-as-it-simmers affair \u2014 start the bean soak Friday night, and note it genuinely tastes better on day two, so make ahead if you can."
+    ],
+    "added_at": "2026-12-16T09:02:35.824721",
+    "photo": "feijoada-brazilian-black-bean-pork-stew-224ae0c0.webp"
+  }
+]
