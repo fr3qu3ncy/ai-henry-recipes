@@ -83,5 +83,42 @@
     ],
     "added_at": "2026-12-20T09:03:13.800458",
     "photo": "xiaolongbao-shanghai-soup-dumplings-3d11334c.jpg"
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Test Imperial Conversions",
+    "why": "This recipe tests that imperial measurements are automatically converted to metric.",
+    "source": "Test",
+    "author": "Henry",
+    "serves": "4",
+    "ingredients": [
+      "8 oz spaghetti",
+      "2 lbs chicken breast",
+      "3 tbsp olive oil",
+      "1 1/2 cups chopped onions",
+      "4-6 oz mushrooms",
+      "1 teaspoon salt",
+      "1/2 cup white wine",
+      "2 lbs tomatoes, chopped"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Bring a large pot of salted water to boil for the 8 oz spaghetti.",
+          "Heat 2 tbsp olive oil in a large pan over medium heat."
+        ]
+      },
+      {
+        "phase": "Cook",
+        "steps": [
+          "Add the 2 lbs chicken breast to the pan and cook until browned.",
+          "Add 1 1/2 cups chopped onions and 4-6 oz mushrooms, saut\u00e9 until soft.",
+          "Pour in 1/2 cup white wine and let it reduce by half.",
+          "Add 2 lbs chopped tomatoes and simmer for 20 minutes."
+        ]
+      }
+    ],
+    "added_at": "2026-12-20T12:13:01.065535"
   }
 ]
