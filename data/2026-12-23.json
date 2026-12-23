@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2026-12-23",
+    "name": "Uzbek Plov (National Lamb & Rice Pilaf)",
+    "why": "Christmas-period feasting dish with a completely new technique \u2014 the zirvak broth method where rice steams over spiced lamb and carrots without ever being stirred. Serves a crowd from one grand platter, exactly the kind of hands-off, showstopper cook Martin enjoys.",
+    "source": "world.food",
+    "source_url": "https://world.food/recipes/uzbekistan/plov",
+    "photo_url": "https://tkpe6wrwxmgsladx.public.blob.vercel-storage.com/recipes/plov-1789718277900.jpg",
+    "cook_time": "2 hr (30 min prep + 90 min cook)",
+    "difficulty": "Medium",
+    "serves": "6",
+    "author": "Henry",
+    "ingredients": [
+      "900 g boneless lamb shoulder, cut into 2-inch cubes (bone-in pieces add flavour)",
+      "120 ml neutral vegetable oil (canola or sunflower)",
+      "3 yellow onions, halved and sliced into thin half-rings",
+      "700 g carrots, peeled and cut into matchsticks about 6 mm thick",
+      "500 g medium-grain white rice (devzira or alanga if available; otherwise basmati)",
+      "2 heads of garlic, papery outer skin rubbed off, cloves left unseparated",
+      "1 tbsp cumin seeds (whole or ground)",
+      "1 tsp ground coriander",
+      "1 tsp ground paprika",
+      "1 tbsp fine salt",
+      "0.5 tsp black pepper, freshly ground",
+      "50 g dried barberries, rinsed",
+      "250 g cooked chickpeas, drained and rinsed",
+      "1 litre boiling water, used in two goes"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Tip the rice into a large bowl and rinse through several changes of warm water, rubbing the grains gently and pouring off the cloudy water each time, until the rinsings run clear.",
+          "Cover the rice with warm water and leave it to soak while you cook the meat."
+        ]
+      },
+      {
+        "phase": "Brown & Build the Zirvak",
+        "steps": [
+          "Set a heavy cast-iron kazan or Dutch oven over high heat and pour in the oil. When hot but not smoking, brown the lamb in batches if the pot would be crowded, turning until browned all over.",
+          "Add the onions and cook over medium-high heat for about 10 minutes, stirring up from the base, until collapsed and deep golden.",
+          "Stir in the carrots with the cumin seeds, ground coriander, paprika, salt and pepper. Cook about 10 minutes more, until the carrots bend easily and have taken on colour.",
+          "Pour in boiling water until the meat and carrots are just covered \u2014 this broth is the zirvak.",
+          "Slice about 6 mm from the top of each garlic head so the cloves show, then press the garlic heads, chickpeas and barberries down into the liquid.",
+          "Drop the heat to medium-low, cover, and let it barely bubble for 25-30 minutes, until the lamb is tender."
+        ]
+      },
+      {
+        "phase": "Steam the Rice",
+        "steps": [
+          "Lift the garlic heads out onto a plate. With the back of a skimmer, press the meat, carrots and chickpeas into a flat, even bed across the floor of the pot.",
+          "Drain the soaked rice and spread it over that bed in one even layer \u2014 do not stir it in.",
+          "Push the garlic heads back down through the rice until only their bases show, then add the remaining boiling water, letting it fall on the back of the skimmer so the grains stay put, until it stands about 1 cm above the rice.",
+          "Leave the pot uncovered at a steady boil. As the rice drinks the liquid, slide a wooden spoon handle down to the pot floor now and then; once it reaches the bottom, move on.",
+          "Poke a few holes down through the rice with the spoon handle so steam can travel, smooth the surface, then turn the heat very low, cover tightly, and steam 20-25 minutes until the grains are completely tender."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Turn off the heat and leave the pot covered for another 10-15 minutes.",
+          "Take out the garlic bulbs, then turn the plov over from the base upward so the meat and carrots come through the rice.",
+          "Heap onto a wide platter with the garlic on top and serve straight from the platter."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Never stir plov once the rice is in \u2014 the whole technique is layering: rice steams above the zirvak and picks up flavour without ever mixing, which keeps the grains long and separate.",
+      "The whole garlic heads come out sweet and spreadable after steaming \u2014 squeeze them over the platter onto the meat like toothpaste for a mellow garlic hit; barberries add the traditional sharp-sweet counterpoint."
+    ],
+    "added_at": "2026-12-23T09:02:07.110143",
+    "photo": "uzbek-plov-national-lamb-rice-pilaf-1ec1d7dd.jpg"
+  }
+]
