@@ -66,7 +66,7 @@
   <div class="filter-bar">
     <input type="search" class="search-box" id="searchBox" placeholder="&#x1f50d; Search recipes by title&hellip;" oninput="applyFilters()" autocomplete="off">
     <button class="filter-btn" id="filterLiked" onclick="toggleLikedFilter()">&#x2764; Show Liked Only</button>
-    <span class="filter-count" id="filterCount" style="display:"><span>13</span> liked</span>
+    <span class="filter-count" id="filterCount" style="display:"><span>14</span> liked</span>
   </div>
   <div class="empty-state" id="noMatches" style="display:none"><p>No recipes match your search.</p></div></div>
 <a href="recipes/2026-12-25-laab-gai-thai-chicken-larb.html" class="recipe-card has-photo"  data-title="Laab Gai (Thai Chicken Larb)">
@@ -484,11 +484,12 @@
     <div class="card-preview">It's the week soups are dominating the save-lists, and this is French onion soup grown up: the broth is thickened with a...</div>
   </div>
 </a>
-<a href="recipes/2026-11-29-hungarian-goulash-beef-paprika-braise.html" class="recipe-card has-photo"  data-title="Hungarian Goulash (Beef &amp; Paprika Braise)">
+<a href="recipes/2026-11-29-hungarian-goulash-beef-paprika-braise.html" class="recipe-card has-photo" data-liked="true" data-title="Hungarian Goulash (Beef &amp; Paprika Braise)">
   <div class="card-body">
     <div class="card-header">
       <span class="card-date">29 Nov 2026</span>
       <div class="card-badges">
+        <span class="card-liked">&#x2764; Liked</span>
         <span class="card-meta">2h 30m, Medium</span>
       </div>
     </div>
@@ -3326,7 +3327,7 @@
 </a>
 
 <div class="footer">
-  <span>Updated 25 December 2026 at 13:11 BST</span>
+  <span>Updated 25 December 2026 at 13:57 BST</span>
 </div>
 </div>
 </div>
@@ -3351,7 +3352,7 @@ function applyFilters(){
     noMatch.style.display=(shown===0&&q)?'':'none';
   } else {
     countEl.style.display='';
-    countEl.innerHTML='<span>13</span> liked';
+    countEl.innerHTML='<span>14</span> liked';
     noMatch.style.display='none';
   }
 }
