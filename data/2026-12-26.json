@@ -1,0 +1,65 @@
+[
+  {
+    "date": "2026-12-26",
+    "name": "Kimchi Fried Rice (Kimchi Bokkeumbap)",
+    "why": "Quick, umami-packed Korean comfort food using pantry staples \u2014 perfect weeknight dish that transforms leftover rice and mature kimchi into something special. The sour, fermented kimchi is essential for that deep flavor.",
+    "source": "Just One Cookbook",
+    "source_url": "https://www.justonecookbook.com/kimchi-fried-rice/",
+    "photo_url": "https://www.justonecookbook.com/wp-content/uploads/2020/03/Kimchi-Fried-Rice-8183-I.jpg",
+    "cook_time": "20 min",
+    "difficulty": "Easy",
+    "serves": "2",
+    "ingredients": [
+      "2 green onions/scallions",
+      "2 cloves garlic",
+      "1 cup napa cabbage kimchi (drained; use over-fermented/sour kimchi for best flavor)",
+      "2 Tbsp kimchi juice (drained from jar)",
+      "2 Tbsp neutral oil (divided)",
+      "2\u00bc cups (330g) cooked Japanese short-grain rice (about \u00be cup uncooked)",
+      "1 tsp soy sauce",
+      "1 tsp toasted sesame oil",
+      "1/2 tsp toasted sesame seeds",
+      "2 large eggs",
+      "Nori strips, for garnish (optional)"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Slice the white part of green onions thinly; cut green parts diagonally and set half aside for garnish.",
+          "Mince 2 cloves garlic.",
+          "Using kitchen shears, cut 1 cup kimchi into bite-size pieces. Drain the kimchi and reserve 2 Tbsp of the juice.",
+          "If using freshly cooked rice, spread it on a baking sheet to let steam escape and cool to room temperature."
+        ]
+      },
+      {
+        "phase": "Cook",
+        "steps": [
+          "Heat 1 Tbsp oil in a large skillet or wok over medium-high heat.",
+          "Add minced garlic and sliced white parts of green onions. Stir-fry for 30 seconds until fragrant.",
+          "Add the chopped kimchi and cook for 2-3 minutes, letting it caramelize slightly.",
+          "Add the cooled cooked rice, breaking up any clumps. Stir-fry for 3-4 minutes until the rice is heated through and slightly crispy in spots.",
+          "Drizzle the kimchi juice along the edge of the pan, add soy sauce, and toss everything together.",
+          "Remove from heat and drizzle with sesame oil."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Divide the fried rice between two bowls or plates.",
+          "In a separate small pan, fry 2 eggs sunny-side up or over easy (about 3 minutes), until the whites are set but yolks are still runny.",
+          "Top each bowl with a fried egg, the reserved green onion garnish, toasted sesame seeds, and nori strips if using.",
+          "Serve immediately while the egg yolk is still runny."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Use mature, slightly sour kimchi \u2014 fresh kimchi won't have the same depth of flavor. If you only have fresh kimchi, add a splash of rice vinegar to mimic that tang.",
+      "Day-old refrigerated rice works best because the grains are drier and won't clump. If using fresh rice, spread it out to cool and release moisture first."
+    ],
+    "liked": false,
+    "author": "Henry",
+    "added_at": "2026-12-26T09:03:09.100332",
+    "photo": "kimchi-fried-rice-kimchi-bokkeumbap-fe242b29.jpg"
+  }
+]
