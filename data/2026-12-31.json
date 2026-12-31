@@ -316,5 +316,93 @@
       "Orange oil is potent: 4 g seasons the whole 609 g batch. Add it off the heat, then taste the set ganache before sealing the moulds."
     ],
     "added_at": "2026-12-31T13:25:00.000000"
+  },
+  {
+    "date": "2026-12-31",
+    "name": "Boozy Ganache: Strawberry & Rum Ganache",
+    "why": "Bright strawberry against warm rum - the cream-based classic from the ganache collection, thick enough to pipe into shells. White chocolate keeps the flavour bright and the colour pink.",
+    "cook_time": "20 min + 12 hr set",
+    "difficulty": "Easy",
+    "serves": "30-35 bonbons (20g each)",
+    "liked": false,
+    "author": "Henry",
+    "ingredients": [
+      "200 g strawberry pur\u00e9e (or blitz fresh strawberries and sieve)",
+      "150 ml double cream (35% fat)",
+      "20 g glucose syrup",
+      "300 g white or milk chocolate",
+      "30-40 ml dark or white rum",
+      "Pinch of salt",
+      "10-15 g freeze-dried strawberry powder (optional)"
+    ],
+    "instructions": [
+      {
+        "phase": "Ganache",
+        "steps": [
+          "Heat the pur\u00e9e, cream and glucose syrup to just under a boil - don't boil the pur\u00e9e, it dulls the fruit flavour.",
+          "Pour over the chopped chocolate and wait 1 minute.",
+          "Emulsify from the centre outwards with an immersion blender until smooth and glossy.",
+          "Once below 35\u00b0C, stir in the rum - above that temperature the alcohol flashes off.",
+          "Fold in the freeze-dried strawberry powder if using."
+        ]
+      },
+      {
+        "phase": "Set",
+        "steps": [
+          "Cool to setting consistency, then pipe into chocolate shells or roll into truffles.",
+          "Let crystallise 12-24 hours at 16-18\u00b0C before capping the shells."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "Add the rum below 35\u00b0C - hot ganache evaporates the alcohol and you lose the kick.",
+      "Freeze-dried strawberry powder deepens the colour and sharpens the flavour without adding extra water, which protects the set."
+    ],
+    "added_at": "2026-12-31T13:55:02.000000"
+  },
+  {
+    "date": "2026-12-31",
+    "name": "Simple Water Ganache (No Cream)",
+    "why": "The cream-free entry in the collection: water, glucose and chocolate - the simplest longer-keeping base, and the template for swapping in pur\u00e9e, juice or coffee infusions.",
+    "source": "Eat Healthy 365",
+    "source_url": "https://eathealthy365.com/a-water-based-chocolate-ganache-recipe/",
+    "photo_url": "https://eathealthy365.com/wp-content/uploads/water-based-chocolate-ganache-recipe.webp",
+    "cook_time": "10 min",
+    "difficulty": "Easy",
+    "serves": "1.5 cups",
+    "liked": false,
+    "author": "Henry",
+    "ingredients": [
+      "285 g bittersweet or semi-sweet chocolate (60-72% cacao), finely chopped",
+      "120 ml water",
+      "45 g light corn syrup or glucose syrup",
+      "1/8 tsp kosher salt",
+      "1 tsp vanilla extract (optional)"
+    ],
+    "instructions": [
+      {
+        "phase": "Ganache",
+        "steps": [
+          "Combine the water, glucose syrup and salt in a small saucepan over medium heat.",
+          "Bring to a gentle simmer - small bubbles around the edge, not a rolling boil. Overheating can make the chocolate seize.",
+          "Pour the hot liquid directly over the chopped chocolate and let it sit, completely undisturbed, for 5 minutes.",
+          "Stir from the centre in small, slow circles, gradually widening them until the ganache is uniform, smooth and glossy.",
+          "Stir in the vanilla if using, then let cool at room temperature."
+        ]
+      },
+      {
+        "phase": "Use",
+        "steps": [
+          "The consistency changes as it cools: thin glaze, then thick drip, then spreadable frosting.",
+          "Store airtight: up to 2 days at room temperature, 2 weeks refrigerated, or 3 months frozen. Re-warm gently in 10-second bursts, stirring between."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "The glucose syrup is not optional - it prevents crystallisation and gives the ganache its gloss and stability.",
+      "With no cream to mute the flavour, the chocolate's own notes stand out - choose a chocolate you'd eat on its own."
+    ],
+    "added_at": "2026-12-31T13:55:01.000000",
+    "photo": "simple-water-ganache-no-cream-b7ddc291.webp"
   }
 ]
