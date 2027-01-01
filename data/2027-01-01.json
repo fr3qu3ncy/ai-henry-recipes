@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2027-01-01",
+    "name": "Fried Kibbeh (Bulgur & Meat Parcels)",
+    "why": "Lebanon's national dish is a technique project in its own right \u2014 hand-shaping crackly bulgur shells around spiced mince. A hands-on first cook of the year that rewards patience with an unmistakable crunch-then-chew texture.",
+    "source": "BBC Good Food",
+    "source_url": "https://www.bbcgoodfood.com/recipes/fried-kibbeh-bulgur-meat-parcels",
+    "photo_url": "https://images.production.immediate.co.uk/volatile/sites/30/2026/08/Fried-kibbeh-whole-161770a.png?resize=1366,1212",
+    "cook_time": "1 hr 15 min",
+    "difficulty": "Medium",
+    "serves": "4",
+    "author": "Henry",
+    "liked": false,
+    "ingredients": [
+      "325g fine bulgur wheat (for the shell)",
+      "500g lean beef or lamb mince (for the shell)",
+      "1 small onion, roughly chopped (for the shell)",
+      "1 tsp salt",
+      "\u00bd tsp black pepper",
+      "\u00bd tsp ground cinnamon",
+      "1 tsp Arabic seven spice (or standard ground mixed spice)",
+      "1 tbsp olive oil (for the filling)",
+      "1 onion, finely chopped (for the filling)",
+      "250g beef or lamb mince (for the filling)",
+      "2 tbsp pine nuts (optional)",
+      "pinch of Arabic seven spice (or standard ground mixed spice)",
+      "vegetable oil, for frying",
+      "yogurt, hummus, salad and lemon wedges, to serve"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Tip the bulgur wheat into a bowl, cover with cold water and soak for 20 mins. Drain well."
+        ]
+      },
+      {
+        "phase": "Filling",
+        "steps": [
+          "Heat the olive oil in a frying pan over a medium heat. Cook the finely chopped onion for 10 mins until softened.",
+          "Stir in the 250g mince and cook until well browned and crumbled.",
+          "Stir through the pine nuts (if using) and season well with salt, pepper and a pinch of the spice mix. Remove from the heat and set aside to cool completely."
+        ]
+      },
+      {
+        "phase": "Shape",
+        "steps": [
+          "Add the drained bulgur to a food processor along with the 500g mince, the roughly chopped onion, 1 tsp salt, \u00bd tsp black pepper, the cinnamon and the spice mix. Whizz until smooth, adding a couple of tablespoons of water if the mixture feels a little dry.",
+          "Wet your hands and scoop out a small portion (roughly 65g) of the kibbeh mixture \u2014 you should get 22 balls in total. Shape it into a ball, then gently hollow out the centre with your finger to create a shell.",
+          "Spoon a little of the cooled filling into the centre, then carefully seal the opening. Shape into an oval with slightly pointed ends. Repeat with the remaining mixture."
+        ]
+      },
+      {
+        "phase": "Fry",
+        "steps": [
+          "Half-fill a heavy-bottomed pan with vegetable oil and heat to 180C, or until a cube of bread browns within 30 seconds.",
+          "Fry the kibbeh in batches for 4-5 mins, turning occasionally, until crisp and golden. Remove using a slotted spoon and drain on kitchen paper."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Serve with yogurt, hummus, salad and lemon wedges for squeezing over."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "The filling must be completely cold before assembly \u2014 warm filling softens the bulgur shell and it splits in the oil. In a warm kitchen, chill the shaped kibbeh for 15 mins; firmer shells are far easier to handle.",
+      "Keep the oil at a steady 180C and fry in small batches \u2014 too low and the kibbeh drink oil and turn heavy, too high and the shells crack before the filling heats through."
+    ],
+    "added_at": "2027-01-01T09:09:43.317411",
+    "photo": "fried-kibbeh-bulgur-meat-parcels-5d792e7f.png"
+  }
+]
