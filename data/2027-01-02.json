@@ -1,0 +1,91 @@
+[
+  {
+    "date": "2027-01-02",
+    "name": "Cioppino (San Francisco-Style Seafood Stew)",
+    "why": "A rich, tomatoey Italian-American fish stew that is a winter showstopper without much fuss \u2014 and unlike bouillabaisse, it is designed to adapt to whatever seafood you can get. Nearly all the work is a hands-off tomato sauce simmer, with the seafood going in at the end in staged timings.",
+    "source": "The Guardian \u2014 Felicity Cloake\u2019s Masterclass",
+    "source_url": "https://www.theguardian.com/food/2023/sep/27/how-to-make-cioppino-or-san-franciscan-seafood-stew-recipe-felicity-cloake-masterclass",
+    "photo_url": "https://i.guim.co.uk/img/media/bec73d349104f0e96463ec47b3f7f43a87b7db4d/210_1332_3415_3415/master/3415.jpg?width=1200",
+    "cook_time": "1 hr 35 min",
+    "difficulty": "Medium",
+    "serves": "4",
+    "author": "Henry",
+    "liked": false,
+    "ingredients": [
+      "1 onion, peeled and finely chopped",
+      "1 red pepper, trimmed and finely diced",
+      "5 garlic cloves, peeled and crushed",
+      "3 tbsp olive oil",
+      "Salt",
+      "1 tbsp dried oregano",
+      "1 bay leaf",
+      "1/2 tsp chilli flakes",
+      "50g tomato puree",
+      "100ml dry white vermouth (or dry white wine)",
+      "2 x 400g tins chopped tomatoes",
+      "8 large raw shell-on prawns (or 4 langoustines)",
+      "2 tbsp extra-virgin olive oil, plus extra to serve",
+      "12 live mussels (about 160g), cleaned",
+      "200g white fish fillet (e.g. cod or haddock), skinned if needed",
+      "A few fresh thyme sprigs",
+      "2 small brown crabs, cut in half (ask the fishmonger)",
+      "400g live clams",
+      "4 scallops",
+      "1 small bunch flat-leaf parsley, finely chopped, to serve",
+      "Sourdough, to serve"
+    ],
+    "instructions": [
+      {
+        "phase": "Prep",
+        "steps": [
+          "Peel and finely chop the onion, trim and finely dice the pepper, and peel and crush the garlic. Set aside separately.",
+          "Shell the prawns, setting the meat aside and keeping the heads and tails for the stock. Pull the beards off the mussels and devein the prawns.",
+          "Remove the skin from the fish fillet if necessary and cut the flesh into large chunks."
+        ]
+      },
+      {
+        "phase": "Sauce",
+        "steps": [
+          "Heat 3 tbsp olive oil in a large saucepan over medium-low heat. Add the onion with a pinch of salt and saute, stirring from time to time, until it begins to soften.",
+          "Add the diced pepper and continue to fry, stirring occasionally, until it and the onion are soft but not coloured.",
+          "Tip in the crushed garlic, oregano, bay leaf and chilli flakes, and fry for a couple of minutes longer, stirring so the garlic does not catch and burn.",
+          "Add the tomato puree and vermouth, stirring so the puree dissolves, then tip in the tinned tomatoes.",
+          "Fill one of the empty tins with water, swirl to rinse it out, pour into the second tin and repeat. Add this tomatoey liquid to the pan.",
+          "Bring to a boil, then turn down the heat and simmer gently for about 45 minutes, until the mix has the consistency of a thick soup rather than a chunky sauce \u2014 judge by texture, not time. Season to taste."
+        ]
+      },
+      {
+        "phase": "Stock",
+        "steps": [
+          "Heat 2 tbsp extra-virgin olive oil in a largish saucepan over medium heat (if you are using your only large pan for the sauce, decant the sauce into a bowl and use the same pan).",
+          "Fry the prawn heads and tails in the oil for a few minutes, until they turn a vivid pink.",
+          "Pour in 800ml water, stir to combine, bring to a boil, then simmer for 30 minutes.",
+          "Strain the stock, discarding the prawn shells \u2014 you should have about 400ml (make up with water if not)."
+        ]
+      },
+      {
+        "phase": "Cook",
+        "steps": [
+          "Combine the sauce and stock in your largest saucepan, add the thyme leaves and bring to a simmer.",
+          "Add the crabs (if using raw ones), cover and cook for 5 minutes.",
+          "Add the clams and mussels, cover and cook for another 3 minutes.",
+          "Finally, add the scallops, prawns and fish, cover again and cook for 3-5 minutes, until they are opaque and all the mussels and clams have opened (discard any that stay closed).",
+          "Adjust the seasoning to taste."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "steps": [
+          "Divide the stew and seafood between deep bowls.",
+          "Top with chopped parsley and a drizzle of extra-virgin olive oil.",
+          "Serve immediately with chunks of sourdough for scooping."
+        ]
+      }
+    ],
+    "pro_tips": [
+      "You can make the sauce and the prawn stock up to a day ahead and refrigerate separately \u2014 assembly day becomes a 20-minute job.",
+      "Treat the seafood list as a suggestion: choose your mix to suit taste and pocket (you can even skip the prawns and use 400ml ready-made fish stock). Precooked crab should go in at the very end just to warm through."
+    ],
+    "added_at": "2027-01-02T09:03:53.140527"
+  }
+]

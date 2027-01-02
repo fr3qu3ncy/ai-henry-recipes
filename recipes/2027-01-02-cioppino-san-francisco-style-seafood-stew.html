@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Cioppino (San Francisco-Style Seafood Stew) — 02 January 2027</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background-color:#0d1117; font-family:'Segoe UI',Arial,Helvetica,sans-serif; color:#e6edf3; line-height:1.6; }
+  .page-wrapper { padding:20px; }
+  .container { max-width:720px; margin:0 auto; background-color:#161b22; border-radius:12px; overflow:hidden; box-shadow:0 8px 32px rgba(0,0,0,0.4); }
+  .header { background:linear-gradient(135deg,#1a2e1a,#0d1117); padding:28px; border-bottom:3px solid #2ea043; }
+  .header h1 { font-size:26px; font-weight:700; color:#e6edf3; margin-bottom:4px; }
+  .header .recipe-author { font-size:13px; color:#8b949e; margin-bottom:4px; display:flex; align-items:center; gap:6px; }
+  .header .recipe-author .author-badge { font-size:14px; padding:4px 12px; border-radius:8px; font-weight:600; }
+  .header .recipe-author .author-badge.mart { background:#1a3a5c; color:#58a6ff; border:1px solid #2a5a8c; }
+  .header .recipe-author .author-badge.henry { background:#1a3a1a; color:#2ea043; border:1px solid #2a5c2a; }
+  .header .recipe-date { font-size:15px; color:#8b949e; }
+  .hero-photo { width:100%; overflow:hidden; }
+  .hero-photo img { width:100%; height:320px; object-fit:cover; display:block; }
+  .meta { display:flex; gap:10px; margin-top:12px; flex-wrap:wrap; }
+  .meta-badge { font-size:14px; color:#e6edf3; background:#21262d; padding:6px 14px; border-radius:8px; display:flex; align-items:center; gap:6px; }
+  .meta-badge.liked-badge { background:linear-gradient(135deg,#4a1942,#2d1227); border:1px solid #8b2252; color:#f77da0; }
+  .meta-badge.liked-badge .badge-icon { color:#ff4d6d; }
+  .badge-icon { font-size:15px; }
+  .content { padding:24px 28px; }
+  .nav-link { display:inline-block; margin-bottom:20px; color:#58a6ff; text-decoration:none; font-size:15px; }
+  .nav-link:hover { text-decoration:underline; }
+  .section { margin-bottom:24px; }
+  .section-title { font-size:18px; font-weight:600; color:#e6edf3; margin-bottom:12px; padding-bottom:6px; border-bottom:1px solid #21262d; }
+  .why-text { font-size:18px; color:#8b949e; line-height:1.7; }
+  .ingredient { font-size:18px; color:#c9d1d9; padding:4px 0; list-style:none; position:relative; padding-left:16px; }
+  .ingredient::before { content:''; position:absolute; left:0; top:10px; width:6px; height:6px; border-radius:50%; background:#2ea043; }
+  .instruction-phase { margin-bottom:18px; }
+  .phase-title { font-size:16px; font-weight:600; color:#2ea043; margin-bottom:8px; }
+  .steps-list { list-style:none; padding:0; }
+  .step { font-size:18px; color:#c9d1d9; padding:4px 0; padding-left:24px; position:relative; }
+  .step::before { content:'\2192'; position:absolute; left:0; color:#58a6ff; }
+  .pro-tips-section { background:#1c2128; border:1px solid #21262d; border-radius:8px; padding:16px; }
+  .tips-title { font-size:16px; font-weight:600; color:#e3b341; margin-bottom:8px; }
+  .tips-list { list-style:none; padding:0; }
+  .tip { font-size:15px; color:#d4a830; padding:3px 0; padding-left:24px; position:relative; }
+  .tip::before { content:'\2192'; position:absolute; left:0; color:#e3b341; }
+  .source-link { margin-top:16px; font-size:15px; }
+  .source-link a { color:#58a6ff; text-decoration:none; }
+  .source-link a:hover { text-decoration:underline; }
+  .source-link:not(:has(a)) { color:#8b949e; font-style:italic; }
+  .footer { background:#0d1117; padding:16px 28px; text-align:center; border-top:1px solid #21262d; }
+  .footer span { font-size:11px; color:#484f58; }
+  @media (max-width: 600px) {
+    .container { width:100% !important; max-width:100% !important; }
+    .header { padding:16px !important; }
+    .content { padding:16px !important; }
+    .footer { padding:12px 16px !important; }
+    .hero-photo img { height:200px !important; }
+  }
+</style>
+</head>
+<body>
+<div class="page-wrapper">
+<div class="container">
+<div class="header">
+  <h1>Cioppino (San Francisco-Style Seafood Stew)</h1>
+  <div class="recipe-author"><span class="author-badge henry">Henry</span> recipe</div>
+  <div class="recipe-date">02 January 2027</div>
+  <div class="meta"><span class="meta-badge"><span class="badge-icon">&#x23f1;</span> 1 hr 35 min</span>
+<span class="meta-badge"><span class="badge-icon">&#x1f4aa;</span> Medium</span>
+<span class="meta-badge"><span class="badge-icon">&#x1f387;</span> Serves 4</span>
+</div>
+</div>
+
+<div class="content">
+  <a href="../index.html" class="nav-link">&#x2190; Back to all recipes</a>
+  <div class="source-link"><a href="https://www.theguardian.com/food/2023/sep/27/how-to-make-cioppino-or-san-franciscan-seafood-stew-recipe-felicity-cloake-masterclass" target="_blank" rel="noopener">The Guardian — Felicity Cloake’s Masterclass &#x2197;</a></div>
+
+  <div class="section">
+    <h2 class="section-title">Why This Recipe</h2>
+    <p class="why-text">A rich, tomatoey Italian-American fish stew that is a winter showstopper without much fuss — and unlike bouillabaisse, it is designed to adapt to whatever seafood you can get. Nearly all the work is a hands-off tomato sauce simmer, with the seafood going in at the end in staged timings.</p>
+  </div>
+  <div class="section">
+    <h2 class="section-title">Ingredients</h2>
+    <ul class="ingredients-list">
+<li class="ingredient">1 onion, peeled and finely chopped</li>
+<li class="ingredient">1 red pepper, trimmed and finely diced</li>
+<li class="ingredient">5 garlic cloves, peeled and crushed</li>
+<li class="ingredient">3 tbsp (44ml) olive oil</li>
+<li class="ingredient">Salt</li>
+<li class="ingredient">1 tbsp (15ml) dried oregano</li>
+<li class="ingredient">1 bay leaf</li>
+<li class="ingredient">1/2 tsp (2.5ml) chilli flakes</li>
+<li class="ingredient">50g tomato puree</li>
+<li class="ingredient">100ml dry white vermouth (or dry white wine)</li>
+<li class="ingredient">2 x 400g tins chopped tomatoes</li>
+<li class="ingredient">8 large raw shell-on prawns (or 4 langoustines)</li>
+<li class="ingredient">2 tbsp (30ml) extra-virgin olive oil, plus extra to serve</li>
+<li class="ingredient">12 live mussels (about 160g), cleaned</li>
+<li class="ingredient">200g white fish fillet (e.g. cod or haddock), skinned if needed</li>
+<li class="ingredient">A few fresh thyme sprigs</li>
+<li class="ingredient">2 small brown crabs, cut in half (ask the fishmonger)</li>
+<li class="ingredient">400g live clams</li>
+<li class="ingredient">4 scallops</li>
+<li class="ingredient">1 small bunch flat-leaf parsley, finely chopped, to serve</li>
+<li class="ingredient">Sourdough, to serve</li>
+    </ul>
+  </div>
+  <div class="section">
+    <h2 class="section-title">Instructions</h2>
+<div class="instruction-phase">
+  <h3 class="phase-title">Prep</h3>
+  <ul class="steps-list">
+    <li class="step">Peel and finely chop the onion, trim and finely dice the pepper, and peel and crush the garlic. Set aside separately.</li>
+    <li class="step">Shell the prawns, setting the meat aside and keeping the heads and tails for the stock. Pull the beards off the mussels and devein the prawns.</li>
+    <li class="step">Remove the skin from the fish fillet if necessary and cut the flesh into large chunks.</li>
+  </ul>
+</div>
+<div class="instruction-phase">
+  <h3 class="phase-title">Sauce</h3>
+  <ul class="steps-list">
+    <li class="step">Heat 3 tbsp (44ml) olive oil in a large saucepan over medium-low heat. Add the onion with a pinch of salt and saute, stirring from time to time, until it begins to soften.</li>
+    <li class="step">Add the diced pepper and continue to fry, stirring occasionally, until it and the onion are soft but not coloured.</li>
+    <li class="step">Tip in the crushed garlic, oregano, bay leaf and chilli flakes, and fry for a couple of minutes longer, stirring so the garlic does not catch and burn.</li>
+    <li class="step">Add the tomato puree and vermouth, stirring so the puree dissolves, then tip in the tinned tomatoes.</li>
+    <li class="step">Fill one of the empty tins with water, swirl to rinse it out, pour into the second tin and repeat. Add this tomatoey liquid to the pan.</li>
+    <li class="step">Bring to a boil, then turn down the heat and simmer gently for about 45 minutes, until the mix has the consistency of a thick soup rather than a chunky sauce — judge by texture, not time. Season to taste.</li>
+  </ul>
+</div>
+<div class="instruction-phase">
+  <h3 class="phase-title">Stock</h3>
+  <ul class="steps-list">
+    <li class="step">Heat 2 tbsp (30ml) extra-virgin olive oil in a largish saucepan over medium heat (if you are using your only large pan for the sauce, decant the sauce into a bowl and use the same pan).</li>
+    <li class="step">Fry the prawn heads and tails in the oil for a few minutes, until they turn a vivid pink.</li>
+    <li class="step">Pour in 800ml water, stir to combine, bring to a boil, then simmer for 30 minutes.</li>
+    <li class="step">Strain the stock, discarding the prawn shells — you should have about 400ml (make up with water if not).</li>
+  </ul>
+</div>
+<div class="instruction-phase">
+  <h3 class="phase-title">Cook</h3>
+  <ul class="steps-list">
+    <li class="step">Combine the sauce and stock in your largest saucepan, add the thyme leaves and bring to a simmer.</li>
+    <li class="step">Add the crabs (if using raw ones), cover and cook for 5 minutes.</li>
+    <li class="step">Add the clams and mussels, cover and cook for another 3 minutes.</li>
+    <li class="step">Finally, add the scallops, prawns and fish, cover again and cook for 3-5 minutes, until they are opaque and all the mussels and clams have opened (discard any that stay closed).</li>
+    <li class="step">Adjust the seasoning to taste.</li>
+  </ul>
+</div>
+<div class="instruction-phase">
+  <h3 class="phase-title">Serve</h3>
+  <ul class="steps-list">
+    <li class="step">Divide the stew and seafood between deep bowls.</li>
+    <li class="step">Top with chopped parsley and a drizzle of extra-virgin olive oil.</li>
+    <li class="step">Serve immediately with chunks of sourdough for scooping.</li>
+  </ul>
+</div>
+  </div>
+  <div class="pro-tips-section">
+  <h3 class="tips-title">Pro Tips</h3>
+  <ul class="tips-list">
+    <li class="tip">You can make the sauce and the prawn stock up to a day ahead and refrigerate separately — assembly day becomes a 20-minute job.</li>
+    <li class="tip">Treat the seafood list as a suggestion: choose your mix to suit taste and pocket (you can even skip the prawns and use 400ml ready-made fish stock). Precooked crab should go in at the very end just to warm through.</li>
+  </ul>
+</div>
+
+</div>
+<div class="footer">
+  <span>Generated by Henry &middot; Daily Recipe &middot; 02 January 2027</span>
+</div>
+</div>
+</div>
+</body>
+</html>
